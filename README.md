@@ -41,8 +41,8 @@
   <img src="https://custom-icon-badges.demolab.com/badge/Microsoft%20365-008ad2?logo=windows10&logoColor=white&style=flat" />
   <img src="https://custom-icon-badges.demolab.com/badge/Microsoft%20Azure-008ad2?logo=msazure&logoColor=white&style=flat" />
   <img src="https://img.shields.io/badge/T%20Cloud%20Public-E20074?style=flat&logo=iCloud&labelColor=ffffff&logoColor=E20074" />
+  <img src="https://img.shields.io/badge/StackIT%20 Cloud-172B4D?style=flat&logo=iCloud&labelColor=ffffff&logoColor=172B4D" />
   <img src="https://img.shields.io/badge/OpenStack-ee003e?logo=openstack&logoColor=white&style=flat" />
-  <img src="https://img.shields.io/badge/Nextcloud-0082c5?logo=Nextcloud&logoColor=white&style=flat" />
 </p>
 
 
@@ -79,14 +79,13 @@
   <img src="https://img.shields.io/badge/Github-293238?logo=github&logoColor=white&style=flat" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-293238?logo=github-actions&logoColor=white&style=flat" />
   <img src="https://img.shields.io/badge/Concourse%20CI-3398DC?logo=concourse&logoColor=white&style=flat" />
+  <img src="https://img.shields.io/badge/Nextcloud-0082c5?logo=Nextcloud&logoColor=white&style=flat" />
   <img src="https://img.shields.io/badge/Forgejo-FB923C?logo=forgejo&logoColor=white&style=flat" />
   <img src="https://img.shields.io/badge/RenovateBot-308BE3?logo=renovate&logoColor=white&style=flat" />
   <img src="https://img.shields.io/badge/Keycloak-4D4D4D?logo=keycloak&logoColor=white&style=flat" />
   <img src="https://img.shields.io/badge/PocketID-1572B6?logo=pexels&logoColor=white&style=flat" />
-  <img src="https://img.shields.io/badge/Traefik-24A1C1?logo=traefikproxy&logoColor=white&style=flat" />
   <img src="https://img.shields.io/badge/Caddy-1F88C0?logo=caddy&logoColor=white&style=flat" />
   <img src="https://img.shields.io/badge/Samba-ec0021?logo=bandcamp&logoColor=white&style=flat" />
-  <img src="https://img.shields.io/badge/HasiCorp%20Vault-FFEC6E?logo=vault&logoColor=white&style=flat" />
   <img src="https://img.shields.io/badge/Gopass-1868F2?logo=enpass&logoColor=white&style=flat" />
   <img src="https://img.shields.io/badge/Sops-21416b?logo=pastebin&logoColor=white&style=flat" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=flat&logo=Jira&logoColor=white" />
@@ -108,14 +107,27 @@
   <img src="https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white&style=flat" />
   <img src="https://img.shields.io/badge/Terragrunt-7B42BC?logo=terraform&logoColor=white&style=flat" />
   <img src="https://img.shields.io/badge/Markdown-181717?logo=markdown&logoColor=white&style=flat" />
+</p>
+
+### 🧰 Kubernetes Tools
+<p>
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&labelColor=ffffff&logoColor=326CE5" />
   <img src="https://img.shields.io/badge/K3s-FFC61C?style=flat&logo=k3s&labelColor=ffffff&logoColor=FFC61C" />
-  <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat&logo=argo&labelColor=ffffff&logoColor=EF7B4D" />
-  <img src="https://img.shields.io/badge/FluxCD-5468FF?style=flat&logo=flux&labelColor=ffffff&logoColor=5468FF" />
   <img src="https://img.shields.io/badge/Kubespray-3D647F?style=flat&logo=kubespray&labelColor=ffffff&logoColor=3D647F" />
   <img src="https://img.shields.io/badge/Kubeone-326CE5?style=flat&logo=kubernetes&labelColor=ffffff&logoColor=326CE5" />
   <img src="https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&labelColor=ffffff&logoColor=0F1689" />
+  <img src="https://img.shields.io/badge/Cilium-F8C517?style=flat&logo=cilium&labelColor=ffffff&logoColor=F8C517" />
+  <img src="https://img.shields.io/badge/CertManager-326CE5?style=flat&logo=kubernetes&labelColor=ffffff&logoColor=326CE5" />
+  <img src="https://img.shields.io/badge/Traefik-24A1C1?style=flat&logo=traefikproxy&labelColor=ffffff&logoColor=24A1C1" />
+  <img src="https://img.shields.io/badge/MetalLB-2F80ED?style=flat&logo=kubernetes&labelColor=ffffff&logoColor=2F80ED" />
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&labelColor=ffffff&logoColor=FF6600" />
+  <img src="https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat&logo=argo&labelColor=ffffff&logoColor=EF7B4D" />
+  <img src="https://img.shields.io/badge/Headlamp-ECD53F?style=flat&logo=kubernetes&labelColor=ffffff&logoColor=ECD53F" />
+  <img src="https://img.shields.io/badge/OpenBao-E336D5C?style=flat&logo=openbao&labelColor=ffffff&logoColor=336D5C" />
+  <img src="https://img.shields.io/badge/Velero-1BBAE0?style=flat&logo=kubernetes&labelColor=ffffff&logoColor=1BBAE0" />
+  <img src="https://img.shields.io/badge/Kyverno-FBA457?style=flat&logo=kubernetes&labelColor=ffffff&logoColor=FBA457" />
 </p>
+
 
 ### 📝 Scripting Tools
 <p>
